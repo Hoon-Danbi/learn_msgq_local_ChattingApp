@@ -67,16 +67,16 @@ gcc -o client client.c -lrt -lpthread
 - 메시지 입력 후 엔터를 치면 서버를 통해 다른 클라이언트에게 전송됨
 - Ctrl+C 또는 EOF (Ctrl+D) 시 종료
 ## message format
-### 1.등록 메시지
-
+### 1. 등록 메시지
+```
 REGISTER:<nickname>:<client_queue_name>
-
-### 2.퇴장 메시지
-
+```
+### 2. 퇴장 메시지
+```
 DEREGISTER:<nickname>
-
-### 3.일반 메시지
-
+```
+### 3. 일반 메시지
+```
 <nickname>: <message>
-
+```
 
