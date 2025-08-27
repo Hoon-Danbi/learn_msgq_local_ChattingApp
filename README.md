@@ -1,4 +1,4 @@
-#Chat Application using POSIX Message Queues
+# Chat Application using POSIX Message Queues
 ## 개요
 POSIX 메시지 큐(mqueue)를 활용하여 개인 로컬 사이의 채팅 어플리케이션 입니다. 
 서버는 여러 클라이언트를 관리하며, 클라이언트는 닉네임을 사용하여 메시지를 주고받을 수 있습니다.
